@@ -24,5 +24,10 @@ window.COUPANG_LINKS = {
   /* ③ 차량용 무선 청소기 3종 */
   "car-xiaomi-mijia": "",
   "car-vendict-pro": "",
-  "car-bd-bhhv315": ""
+  "car-bd-bhhv315": "",
+
+  /* ④ 원룸 난방기 3종 */
+  "heat-ptc-2000": "",
+  "heat-oil-1500": "",
+  "heat-conv-2000": ""
 };
