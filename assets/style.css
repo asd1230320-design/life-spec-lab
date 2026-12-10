@@ -103,6 +103,7 @@ th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px sol
 thead th{background:var(--soft);font-size:.84rem;font-weight:700;color:var(--ink-soft);white-space:nowrap}
 tbody th{font-weight:600;color:var(--ink-soft);white-space:nowrap;background:#fcfdfe}
 tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+.scroll-hint{display:none}
 td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 .tbl-note{font-size:.82rem;color:var(--muted);margin:8px 0 26px}
 .tldr li strong{color:var(--ink)}
@@ -177,6 +178,12 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
   .buy{padding:13px 14px}
   .buy-actions{margin-left:0;width:100%}
   .buy-actions .btn{width:100%}
+  .scroll-hint{display:block;font-size:.8rem;color:var(--muted);margin:0 0 6px}
+  table{min-width:560px;font-size:.85rem}
+  caption{padding:9px 12px 7px;font-size:.78rem}
+  th,td{padding:9px 10px}
+  tbody th{position:sticky;left:0;z-index:2;background:#fcfdfe;box-shadow:1px 0 0 var(--line)}
+  thead th:first-child{position:sticky;left:0;z-index:3;background:var(--soft);box-shadow:1px 0 0 var(--line)}
   .card-foot{padding:0 16px 16px}
   .card-top{padding:16px 16px 0}
 }
