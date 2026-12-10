@@ -91,7 +91,7 @@ hr{border:0;border-top:1px solid var(--line);margin:2.4em 0}
 .article-meta{display:flex;gap:8px 14px;flex-wrap:wrap;color:var(--muted);font-size:.86rem;margin:6px 0 22px}
 .article-meta span{display:inline-flex;align-items:center;gap:6px}
 .tldr{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;margin:0 0 28px}
-.tldr strong{display:block;margin-bottom:6px;font-size:.9rem;color:var(--accent-dark);letter-spacing:.01em}
+.tldr > strong{display:block;margin-bottom:6px;font-size:.9rem;color:var(--accent-dark);letter-spacing:.01em}
 .tldr ul{margin:0;padding-left:1.1em}
 .tldr li{font-size:.96rem}
 
@@ -105,6 +105,7 @@ tbody th{font-weight:600;color:var(--ink-soft);white-space:nowrap;background:#fc
 tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
 td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 .tbl-note{font-size:.82rem;color:var(--muted);margin:8px 0 26px}
+.tldr li strong{color:var(--ink)}
 .hint{font-size:.8rem;color:var(--muted);display:block;margin-top:4px;font-weight:400}
 
 /* 추천/비추천 */
