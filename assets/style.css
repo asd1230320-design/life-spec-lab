@@ -182,8 +182,8 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
   table{min-width:560px;font-size:.85rem}
   caption{padding:9px 12px 7px;font-size:.78rem}
   th,td{padding:9px 10px}
-  tbody th{position:sticky;left:0;z-index:2;background:#fcfdfe;box-shadow:1px 0 0 var(--line)}
-  thead th:first-child{position:sticky;left:0;z-index:3;background:var(--soft);box-shadow:1px 0 0 var(--line)}
+  tbody th{position:sticky;left:0;z-index:2;background:#fcfdfe;box-shadow:1px 0 0 var(--line), 6px 0 8px -6px rgba(20,24,31,.18)}
+  thead th:first-child{position:sticky;left:0;z-index:3;background:var(--soft);box-shadow:1px 0 0 var(--line), 6px 0 8px -6px rgba(20,24,31,.18)}
   .card-foot{padding:0 16px 16px}
   .card-top{padding:16px 16px 0}
 }
