@@ -12,7 +12,7 @@
  */
 window.COUPANG_LINKS = {
   /* ① 무선 전동드라이버 3종 */
-  "drill-bosch-go3": "",
+  "drill-bosch-go3": "https://link.coupang.com/a/jnI68KflKe",
   "drill-makita-df001dw": "",
   "drill-dewalt-dcf680": "",
 

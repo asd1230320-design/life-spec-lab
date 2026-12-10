@@ -37,7 +37,7 @@ window.COUPANG_LINKS = {
 ```
 
 - 값이 비어 있으면 버튼이 `[여기에 AF7829072 쿠팡 링크 삽입]` 자리표시자로 표시됩니다.
-- 값이 들어가면 자동으로 `쿠팡 최저가 확인` 버튼이 되고, `rel="sponsored noopener noreferrer"`,
+- 값이 들어가면 자동으로 `쿠팡에서 가격 확인` 버튼이 되고, `rel="sponsored noopener noreferrer"`,
   새 창 열기가 적용됩니다.
 
 ## 글 추가할 때 지켜야 하는 것

@@ -15,7 +15,7 @@
       el.setAttribute('rel', 'sponsored noopener noreferrer');
       el.classList.remove('is-placeholder');
       el.removeAttribute('aria-disabled');
-      el.textContent = '쿠팡 최저가 확인';
+      el.textContent = '쿠팡에서 가격 확인';
     } else {
       el.removeAttribute('href');
       el.classList.add('is-placeholder');
