@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asd1230320-design.github.io/life-spec-lab/sitemap.xml

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무선 전동드라이버 3종 비교 — 5N·m만 보고 사면 안 되는 이유 | 생활스펙랩</title>
+<meta name="description" content="보쉬 GO 3, 마끼다 DF001DW, 디월트 DCF680N2를 제조사 공개 스펙으로 비교합니다. 토크 표기 기준(강성/탄성), 회전수, 무게, 충전 방식, 비트 구성과 구매 전 체크포인트 3가지.">
+<link rel="canonical" href="https://asd1230320-design.github.io/life-spec-lab/posts/cordless-driver.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="무선 전동드라이버 3종 비교 — 5N·m만 보고 사면 안 되는 이유">
+<meta property="og:description" content="보쉬 GO 3 · 마끼다 DF001DW · 디월트 DCF680N2 스펙 비교와 구매 전 체크포인트.">
+<meta property="og:url" content="https://asd1230320-design.github.io/life-spec-lab/posts/cordless-driver.html">
+<meta property="article:published_time" content="2026-12-10">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="/life-spec-lab/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/life-spec-lab/assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"무선 전동드라이버 3종 비교 — 5N·m만 보고 사면 안 되는 이유","datePublished":"2026-12-10","dateModified":"2026-12-10","inLanguage":"ko-KR","author":{"@type":"Organization","name":"생활스펙랩"},"publisher":{"@type":"Organization","name":"생활스펙랩"},"mainEntityOfPage":"https://asd1230320-design.github.io/life-spec-lab/posts/cordless-driver.html"}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 이동</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/life-spec-lab/"><span class="brand-mark" aria-hidden="true"></span>생활스펙랩</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/life-spec-lab/posts/cordless-driver.html">공구</a>
+      <a href="/life-spec-lab/posts/dehumidifier.html">제습기</a>
+      <a href="/life-spec-lab/posts/car-vacuum.html">차량</a>
+      <a href="/life-spec-lab/about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="article">
+  <div class="wrap">
+    <div class="article-head">
+      <span class="card-tag">공구 · 무선 드라이버</span>
+      <h1>무선 전동드라이버 3종 비교 — 5N·m만 보고 사면 안 되는 이유</h1>
+      <div class="article-meta">
+        <span>2026. 12. 10.</span><span>·</span><span>약 6분</span><span>·</span><span>제조사 공개 스펙 기준</span>
+      </div>
+    </div>
+
+    <div class="tldr">
+      <strong>3줄 요약</strong>
+      <ul>
+        <li>보쉬 GO 3의 “5N·m”는 <strong>강성(단단한 소재) 기준</strong>입니다. 목재에 나사를 박을 때 체감되는 탄성 토크는 2.5N·m입니다.</li>
+        <li>마끼다 DF001DW는 <strong>비트 81종</strong>이 함께 오고 직선형·권총형으로 모양을 바꿀 수 있습니다. 대신 회전수가 220rpm으로 가장 느립니다.</li>
+        <li>디월트 DCF680N2는 <strong>배터리 2개·430rpm·자이로 방식</strong>으로 반복 작업에 강하지만, 무게가 1.5배이고 비트는 들어 있지 않습니다.</li>
+      </ul>
+    </div>
+
+    <p>가구를 조립하다 나사 머리를 뭉개 본 적이 있다면, 십중팔구 토크가 센 드라이버를 약한 나사에 그대로 쓴 경우입니다. 반대로 힘이 모자라 나사가 반쯤 들어간 채 멈추는 건 토크가 아니라 <strong>회전수와 배터리</strong> 문제인 경우가 많습니다.</p>
+    <p>그래서 이 글은 “어떤 게 제일 세다”가 아니라, <strong>같은 값이 무엇을 뜻하는지</strong>를 기준으로 세 모델을 나란히 놓았습니다. 수치는 모두 제조사가 공개한 스펙에서 가져왔고, 직접 분해하거나 측정한 값은 없습니다.</p>
+
+    <h2>한눈에 보는 스펙 비교</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>무선 전동드라이버 3종 제조사 공개 스펙 (2026년 12월 확인)</caption>
+        <thead>
+          <tr><th scope="col">항목</th><th scope="col">보쉬 GO 3</th><th scope="col">마끼다 DF001DW</th><th scope="col">디월트 DCF680N2</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">정격 전압</th><td>3.6V (2.0Ah)</td><td>3.6V (1.5Ah)</td><td>8V MAX · 공칭 7.2V (1.0Ah ×2)</td></tr>
+          <tr><th scope="row">최대 토크</th><td>5N·m (강성)<br>2.5N·m (탄성)</td><td>6.0N·m <span class="hint">국내 표기 4N·m 자료도 있음</span></td><td>약 4.5N·m (40 in-lbs)</td></tr>
+          <tr><th scope="row">무부하 회전수</th><td class="num">360 rpm</td><td class="num">220 rpm</td><td class="num">0~430 rpm (가변)</td></tr>
+          <tr><th scope="row">무게</th><td class="num">0.32 kg</td><td class="num">0.36 kg</td><td class="num">약 0.5 kg (1.1 lb)</td></tr>
+          <tr><th scope="row">충전</th><td>USB-C · 약 2시간</td><td>USB · 3~5시간</td><td>전용 충전기 · 약 1시간</td></tr>
+          <tr><th scope="row">토크 조절</th><td>기계식 클러치 7단 + MAX</td><td>없음 <span class="hint">스위치 압력으로 조절</span></td><td>클러치 15단 + MAX</td></tr>
+          <tr><th scope="row">비트 구성</th><td>8종 + 연장 홀더</td><td>81종 액세서리 세트</td><td>없음 (1/4" 헥스 별매)</td></tr>
+          <tr><th scope="row">형태</th><td>일자형(스틱)</td><td>직선형 ↔ 권총형 전환</td><td>일자형 ↔ 권총형 전환</td></tr>
+          <tr><th scope="row">특징</th><td>밀어서 작동, 링 LED</td><td>81종 세트, 가성비 구성</td><td>손목 회전으로 속도·방향 제어</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">출처: 보쉬 프로페셔널 제품 페이지·사용설명서, 마끼다 뉴질랜드/홍콩 제품 페이지, 디월트 제품 자료(DCF680N2 데이터시트·설명서). 무게·회전수는 제조사 표기값이며 측정 조건에 따라 달라질 수 있습니다.</p>
+
+    <h2>스펙을 실제로 읽는 법 3가지</h2>
+
+    <h3>1) “5N·m”와 “6N·m”는 같은 자로 잰 값이 아닙니다</h3>
+    <p>보쉬는 토크를 <strong>강성(hard)</strong>과 <strong>탄성(soft)</strong>으로 나눠 표기합니다. 강성은 단단한 금속에 나사를 조일 때, 탄성은 목재처럼 재료가 눌리면서 토크가 흡수되는 상황의 값입니다. 보쉬 GO 3의 5N·m는 강성 기준이고, 같은 제품의 탄성 토크는 2.5N·m입니다.</p>
+    <p>마끼다는 “최대 6.0N·m” 한 값만 표기합니다. 숫자만 나란히 놓으면 마끼다가 보쉬보다 두 배 세 보이지만, 서로 다른 조건의 값을 비교한 것이라 그렇게 단정할 수 없습니다. 실제 체감은 <strong>나사를 박는 재료</strong>가 결정합니다.</p>
+
+    <h3>2) 회전수 220rpm과 430rpm은 “속도”보다 “용도”가 다릅니다</h3>
+    <p>마끼다의 220rpm은 느린 대신 작은 나사를 천천히 조이기 좋습니다. 디월트는 0~430rpm으로 손목을 비트는 각도에 따라 속도가 변해서, 반복 작업에서 손목 피로가 적습니다. 보쉬의 360rpm은 그 중간입니다. 나사가 많지 않은 가정용이라면 220과 360의 차이는 크게 느껴지지 않습니다.</p>
+
+    <h3>3) 무게 0.32kg과 0.5kg은 “오래 들고 있을 때” 갈립니다</h3>
+    <p>나사 하나 조일 때는 차이가 없습니다. 하지만 선반을 머리 위에서 조립하거나 좁은 공간에서 팔을 뻗은 채 오래 작업하면 180g 차이가 그대로 피로가 됩니다. 반대로 힘이 필요한 작업에서는 무게가 안정감으로 작용하기도 합니다.</p>
+
+    <div class="pick-grid">
+      <div class="pick">
+        <h4>이런 분께 → 보쉬 GO 3</h4>
+        <ul>
+          <li>첫 전동드라이버를 사는 경우</li>
+          <li>USB-C 하나로 충전하고 싶은 경우</li>
+          <li>작은 나사 머리를 뭉개고 싶지 않은 경우 (7단 클러치)</li>
+        </ul>
+      </div>
+      <div class="pick">
+        <h4>이런 분께 → 마끼다 DF001DW</h4>
+        <ul>
+          <li>가구 조립·전자제품 수리처럼 비트 종류가 자주 바뀌는 경우</li>
+          <li>좁은 곳은 직선형, 힘 쓸 때는 권총형으로 바꿔 쓰고 싶은 경우</li>
+          <li>비트를 따로 사는 품을 아끼고 싶은 경우</li>
+        </ul>
+      </div>
+      <div class="pick">
+        <h4>이런 분께 → 디월트 DCF680N2</h4>
+        <ul>
+          <li>하루에 나사를 수십~수백 개 조이는 설치·현장 작업</li>
+          <li>배터리를 바꿔 끼우며 끊김 없이 쓰고 싶은 경우</li>
+          <li>정밀한 저속 조절이 필요한 전기·설비 작업</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="avoid">
+      <h4>이런 분께는 비추천</h4>
+      <ul>
+        <li><strong>콘크리트·철판에 구멍을 뚫어야 한다면</strong> 세 모델 모두 드라이버입니다. 해머드릴이나 임팩트드릴이 필요합니다.</li>
+        <li><strong>넓은 데크·목재 구조물 작업이라면</strong> 3.6~8V 드라이버로는 토크가 부족합니다. 18V급 드릴드라이버가 맞습니다.</li>
+        <li><strong>한 번 사서 10년 쓰고 싶다면</strong> 보쉬·마끼다는 배터리 일체형이라 배터리 수명이 다하면 사실상 교체 대상입니다.</li>
+      </ul>
+    </div>
+
+    <h2>구매 전 체크포인트 3</h2>
+    <ol class="points">
+      <li><strong>토크는 “강성/탄성”을 구분해서 보세요.</strong>제품 페이지에 5N·m만 크게 적혀 있으면, 그게 어느 조건의 값인지 확인해야 합니다. 목재용이라면 탄성 토크가 실사용 체감에 가깝습니다.</li>
+      <li><strong>비트 규격은 6.35mm(1/4인치) 헥스인지 확인하세요.</strong>세 모델 모두 같은 규격이라 비트는 호환됩니다. 다만 81종 세트처럼 개수가 많아도 실제로 쓰는 건 십자·일자·육각 몇 개라서, 개수보다 여분 비트를 따로 살 수 있는지가 오래 씁니다.</li>
+      <li><strong>배터리가 일체형인지, 교체형인지 보세요.</strong>보쉬·마끼다는 본체에 배터리가 들어 있어 충전 중에는 못 씁니다. 디월트는 배터리를 바꿔 끼울 수 있지만 배터리·충전기 값이 본체 값에 포함돼 있습니다.</li>
+    </ol>
+
+    <h2>구매 링크</h2>
+    <p style="font-size:.92rem;color:var(--muted)">가격은 판매처와 시점마다 달라서 표에 고정하지 않았습니다. 아래 버튼에서 현재 가격을 확인하세요.</p>
+    <div class="buy-list">
+      <div class="buy">
+        <div><span class="buy-name">보쉬 GO 3 (3.6V, 0.32kg)</span><span class="buy-sub">USB-C 충전 · 7단 클러치 · 비트 8종</span></div>
+        <div class="buy-actions"><a class="btn" data-coupang="drill-bosch-go3">쿠팡 최저가 확인</a></div>
+      </div>
+      <div class="buy">
+        <div><span class="buy-name">마끼다 DF001DW (3.6V, 81종 세트)</span><span class="buy-sub">직선/권총 전환 · 220rpm · 비트 81종</span></div>
+        <div class="buy-actions"><a class="btn" data-coupang="drill-makita-df001dw">쿠팡 최저가 확인</a></div>
+      </div>
+      <div class="buy">
+        <div><span class="buy-name">디월트 DCF680N2 (8V MAX, 배터리 2개)</span><span class="buy-sub">자이로 가변속 · 0~430rpm · 비트 별매</span></div>
+        <div class="buy-actions"><a class="btn" data-coupang="drill-dewalt-dcf680">쿠팡 최저가 확인</a></div>
+      </div>
+    </div>
+
+    <h2>스펙 출처</h2>
+    <div class="sources">
+      <ol>
+        <li>보쉬 프로페셔널 PRO Bosch GO 제품 페이지 (주문번호 0 601 9H2 240): <a href="https://www.bosch-pt.co.kr/kr/ko/products/bosch-go-gen3-06019H2240" rel="noopener" target="_blank">bosch-pt.co.kr</a></li>
+        <li>보쉬 GO 3 사용설명서 (1 609 92A 8ZF, 2023.09): 회전수 360 rpm, 토크 5/2.5N·m, 0.32kg, USB-C, 충전 약 2시간</li>
+        <li>마끼다 DF001DW 제품 페이지: 3.6V, 220rpm, 최대 6.0N·m, 0.36kg, 81종 비트, 직선/권총형, 충전 3~5시간</li>
+        <li>디월트 DCF680N2 제품 자료: 8V MAX, 0~430rpm, 1.1 lb, 배터리 2개·충전기 포함, 1시간 충전</li>
+        <li>디월트 DCF680 설명서: 클러치 15단+MAX, 1/4" 헥스 척, 자이로 방식 작동</li>
+      </ol>
+    </div>
+
+    <div class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+
+    <div class="next-posts">
+      <h2>다음에 볼 글</h2>
+      <ul>
+        <li><a href="/life-spec-lab/posts/dehumidifier.html">원룸 제습기, 12L가 16L보다 전기를 더 먹습니다</a></li>
+        <li><a href="/life-spec-lab/posts/car-vacuum.html">차량용 청소기, 21,000Pa 숫자에 속지 않는 법</a></li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div><strong style="color:var(--ink)">생활스펙랩</strong> · 생활 장비 스펙 비교 노트</div>
+    <div>개인이 운영하는 정보 사이트입니다. 회원가입·댓글·개인정보 수집 기능이 없습니다.</div>
+    <nav aria-label="바닥글 메뉴">
+      <a href="/life-spec-lab/">홈</a>
+      <a href="/life-spec-lab/about.html">사이트 소개</a>
+      <a href="/life-spec-lab/posts/dehumidifier.html">원룸 제습기</a>
+      <a href="/life-spec-lab/posts/car-vacuum.html">차량용 청소기</a>
+    </nav>
+    <div>© <span id="year">2026</span> 생활스펙랩</div>
+  </div>
+</footer>
+
+<script src="/life-spec-lab/assets/coupang-links.js"></script>
+<script src="/life-spec-lab/assets/site.js"></script>
+</body>
+</html>
