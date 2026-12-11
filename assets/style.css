@@ -204,3 +204,160 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 @media (prefers-reduced-motion:reduce){
   *{transition:none !important;animation:none !important}
 }
+
+/* =========================================================
+   2026-12-11 전환 개편 — 1픽 카드 · 대가성 문구 상단 · 접기 · 토스 버튼
+   ========================================================= */
+[hidden]{display:none !important}
+
+/* 대가성 문구(제목 아래·1픽 카드 위) */
+.aff-note{
+  font-size:.78rem;line-height:1.5;color:var(--muted);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:7px 0;margin:2px 0 14px;background:#fff;
+}
+.aff-note b{color:var(--ink-soft)}
+
+/* 1픽 카드 */
+.pick-card{
+  border:1px solid var(--line);border-radius:16px;background:#fff;
+  box-shadow:var(--shadow);padding:14px 14px 12px;margin:0 0 22px;
+}
+.pick-kicker{
+  margin:0 0 10px;font-size:.76rem;font-weight:800;letter-spacing:.02em;
+  color:#fff;background:var(--accent);border-radius:999px;
+  display:inline-block;padding:4px 10px;
+}
+.pick-kicker span{font-weight:600;opacity:.85;margin-left:6px}
+.pick-main{display:flex;gap:12px;align-items:flex-start}
+.pick-photo{
+  flex:0 0 102px;width:102px;height:102px;object-fit:contain;
+  border:1px solid var(--line);border-radius:10px;background:var(--soft);padding:4px;
+}
+.pick-body{min-width:0}
+.pick-name{margin:0 0 5px;font-size:.98rem;line-height:1.28;letter-spacing:-.02em}
+.pick-name span{display:block;font-size:.78rem;color:var(--muted);font-weight:500;margin-top:1px}
+.pick-reasons{margin:0;padding-left:1em;font-size:.86rem;line-height:1.42}
+.pick-reasons li{margin:.2em 0}
+.pick-reasons b{color:var(--ink)}
+.pick-con{
+  margin:9px 0 0;font-size:.81rem;line-height:1.45;color:#7c3d09;
+  background:var(--warn-soft);border-radius:8px;padding:7px 9px;
+}
+
+/* CTA */
+.cta-row{display:grid;gap:8px;margin:10px 0 0}
+.btn-lg{padding:13px 18px;font-size:1rem;border-radius:12px;width:100%;min-height:48px}
+.btn-ghost{
+  background:#fff;color:var(--accent-dark);border:1px solid var(--line);
+  font-weight:700;width:100%;padding:10px 16px;min-height:44px;
+}
+.btn-ghost:hover{background:var(--soft);color:var(--accent-dark);text-decoration:none}
+.cta-note{margin:8px 0 0;font-size:.76rem;color:var(--muted);line-height:1.45}
+
+/* 짧은 3줄 요약 */
+.quick3{margin:0 0 22px}
+.quick3 strong{display:block;font-size:.84rem;color:var(--accent-dark);margin-bottom:3px}
+.quick3 ul{margin:0;padding-left:1.1em}
+.quick3 li{font-size:.93rem;margin:.12em 0}
+
+/* 접어 두는 전체 스펙표·요금표 */
+details.fold{
+  border:1px solid var(--line);border-radius:12px;background:#fff;
+  margin:0 0 12px;padding:0 14px;
+}
+details.fold>summary{
+  cursor:pointer;list-style:none;padding:12px 0;font-size:.9rem;font-weight:700;
+  color:var(--accent-dark);display:flex;justify-content:space-between;gap:10px;align-items:center;
+}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary::after{content:"펼치기";font-size:.76rem;font-weight:600;color:var(--muted);white-space:nowrap}
+details.fold[open]>summary::after{content:"접기"}
+details.fold .fold-body{padding:0 0 10px;border-top:1px solid var(--line)}
+details.fold .fold-body>*:first-child{margin-top:12px}
+details.fold .fold-body>*:last-child{margin-bottom:0}
+
+/* 중간 CTA */
+.cta-mid{
+  display:flex;align-items:center;gap:10px;border:1px solid var(--line);
+  border-radius:12px;padding:10px 12px;margin:22px 0;background:var(--soft);
+}
+.cta-mid img{width:52px;height:52px;object-fit:contain;border-radius:8px;background:#fff;border:1px solid var(--line);flex:0 0 auto}
+.cta-mid .pick-name{font-size:.9rem;margin:0}
+.cta-mid .btn{margin-left:auto;flex:0 0 auto}
+
+/* 하단 구매 목록 — 1픽만 강조 */
+.buy.is-pick{border:2px solid var(--accent);background:var(--accent-soft)}
+.buy.is-alt{background:#fff;border-color:var(--line)}
+.buy.is-alt .buy-name{font-weight:600;font-size:.93rem}
+.buy.is-alt .btn{background:#fff;color:var(--accent-dark);border:1px solid var(--line);font-size:.84rem;font-weight:700;padding:8px 12px}
+.buy.is-alt .btn:hover{background:var(--soft)}
+.buy-badge{
+  display:inline-block;font-size:.68rem;font-weight:800;color:#fff;background:var(--accent);
+  border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:2px;letter-spacing:.02em;
+}
+
+/* 핵심 3개만 비교 (작은 표) */
+.mini-table{width:100%;min-width:0;font-size:.86rem}
+.mini-table th,.mini-table td{padding:8px 6px;text-align:center}
+.mini-table thead th{font-size:.78rem;white-space:normal}
+.mini-table tbody th{text-align:left;font-size:.8rem}
+.mini-table .win{background:var(--accent-soft);font-weight:700}
+
+/* 홈 — 이번 주 1픽 · 카테고리 타일 · 글 목록 */
+.hero-sm{
+  padding:20px 0 16px;border-bottom:1px solid var(--line);
+  background:radial-gradient(900px 220px at 12% -20%, #e9f7f4 0%, rgba(255,255,255,0) 70%);
+}
+.hero-sm h1{font-size:clamp(1.34rem,5.2vw,1.7rem);margin:0 0 6px}
+.hero-sm p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.home-note{font-size:.76rem;color:var(--muted);line-height:1.5;margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
+.section-tight{padding:22px 0}
+.section-tight h2{font-size:1.05rem;margin:0 0 4px}
+.section-tight .sub{font-size:.84rem;color:var(--muted);margin:0 0 12px}
+.cat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0}
+.cat{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;color:var(--ink)}
+.cat:hover{text-decoration:none;border-color:#cbd9d6}
+.cat img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--soft);padding:8px}
+.cat b{display:block;font-size:.92rem;padding:8px 10px 0}
+.cat span{display:block;font-size:.76rem;color:var(--muted);padding:2px 10px 10px;line-height:1.35}
+.post-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.post-list li{border:1px solid var(--line);border-radius:10px;background:#fff;padding:10px 12px}
+.post-list a{display:block;font-size:.92rem;font-weight:700;line-height:1.35}
+.post-list em{display:block;font-style:normal;font-size:.8rem;color:var(--muted);font-weight:400;margin-top:2px}
+.post-list .tag{display:inline;} 
+.list-stats{font-size:.78rem;color:var(--muted);margin:0 0 10px}
+
+@media (max-width:640px){
+  .article{padding-top:16px}
+  .article-head .card-tag{margin-bottom:7px}
+  .article h1{font-size:clamp(1.24rem,6.2vw,1.5rem);line-height:1.3;margin-bottom:6px}
+  .article-meta{margin:0 0 10px;font-size:.78rem;gap:6px 10px}
+  .aff-note{font-size:.72rem;padding:6px 0;margin:0 0 10px}
+  .pick-card{padding:12px 12px 10px;border-radius:14px;margin-bottom:20px}
+  .pick-kicker{font-size:.72rem;padding:3px 9px;margin-bottom:8px}
+  .pick-main{gap:10px}
+  .pick-photo{flex-basis:88px;width:88px;height:88px}
+  .pick-name{font-size:.92rem}
+  .pick-name span{font-size:.72rem}
+  .pick-reasons{font-size:.81rem;line-height:1.4;padding-left:.95em}
+  .pick-con{font-size:.76rem;padding:6px 8px;margin-top:8px}
+  .cta-row{margin-top:8px}
+  .btn-lg{font-size:.95rem;padding:12px 14px}
+  .quick3 li{font-size:.88rem}
+  .cta-mid{display:block}
+  .cta-mid .btn{margin-left:0;width:100%;margin-top:8px}
+  .mini-table{font-size:.8rem}
+  .mini-table th,.mini-table td{padding:7px 4px}
+  .buy.is-alt .buy-actions{margin-left:0;width:100%}
+}
+
+/* 넓은 화면에서 1픽 카드·카테고리 타일이 헐렁해 보이지 않게 */
+@media (min-width:641px){
+  .cat-grid{grid-template-columns:repeat(4,1fr)}
+  .pick-card{padding:18px 20px 16px}
+  .pick-photo{flex-basis:132px;width:132px;height:132px}
+  .pick-name{font-size:1.08rem}
+  .pick-reasons{font-size:.94rem}
+  .pick-card .btn-lg{max-width:440px}
+}

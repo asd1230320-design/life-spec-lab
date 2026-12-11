@@ -30,3 +30,25 @@ window.COUPANG_LINKS = {
   "heat-oil-1500": "https://link.coupang.com/a/jnKbGsXVAG",
   "heat-conv-2000": "https://link.coupang.com/a/jnKbGzidZk"
 };
+
+/* 토스쇼핑 쉐어링크 링크 설정 파일
+ * ------------------------------------------------------------
+ * 상품별로 발급받은 링크를 따옴표 안에 붙여넣으면 사이트의 토스 버튼이 그때 나타납니다.
+ * 비어 있으면 그 상품의 토스 버튼은 아예 보이지 않습니다(자동 숨김).
+ * 발급: 토스 앱/쉐어링크 웹 → 상품 상세 → 링크 발급(2026-12 기준 상품별 수동 발급)
+ * 주의: 「토스가 더 싸다」 같은 가격 우위 문구는 쓰지 않습니다. 5%는 내 수수료입니다.
+ */
+window.TOSS_LINKS = {
+  "dehum-winix-16": "",
+  "dehum-lg-20": "",
+  "dehum-winix-12": "",
+  "heat-ptc-2000": "",
+  "heat-oil-1500": "",
+  "heat-conv-2000": "",
+  "drill-bosch-go3": "",
+  "drill-makita-df001dw": "",
+  "drill-dewalt-dcf680": "",
+  "car-xiaomi-mijia": "",
+  "car-vendict-pro": "",
+  "car-bd-bhhv315": ""
+};
