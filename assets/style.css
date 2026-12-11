@@ -77,6 +77,7 @@ hr{border:0;border-top:1px solid var(--line);margin:2.4em 0}
 .card:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(20,24,31,.06),0 14px 30px rgba(20,24,31,.09)}
 .card:hover a{text-decoration:none}
 .card-top{padding:18px 20px 0}
+.card-img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:var(--soft);border-bottom:1px solid var(--line);padding:12px}
 .card-tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--accent-dark);background:var(--accent-soft);border-radius:6px;padding:3px 8px;margin-bottom:10px}
 .card h3{margin:0 0 8px;font-size:1.12rem}
 .card p{color:var(--muted);font-size:.94rem;margin:0 0 14px}
@@ -139,6 +140,14 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 .btn.is-placeholder{background:#fff;color:var(--muted);border:1px dashed #c9d2de;font-weight:600;cursor:default}
 .btn.is-placeholder:hover{background:#fff;color:var(--muted);text-decoration:none}
 
+/* 제품 이미지 */
+.prod-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 16px}
+.prod{border:1px solid var(--line);border-radius:12px;background:#fff;padding:10px 10px 8px;text-align:center}
+.prod img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.prod b{display:block;font-size:.82rem;font-weight:700;color:var(--ink);margin-top:6px;line-height:1.35}
+.prod span{display:block;font-size:.76rem;color:var(--muted);line-height:1.35}
+.buy-thumb{flex:0 0 auto;width:84px;height:84px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px}
+
 /* 안내 박스 */
 .note-box{background:var(--warn-soft);border:1px solid #f5d9b3;border-radius:12px;padding:15px 17px;font-size:.9rem;color:#7c3d09;margin:0 0 26px}
 .note-box strong{color:#7c3d09}
@@ -186,6 +195,11 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
   thead th:first-child{position:sticky;left:0;z-index:3;background:var(--soft);box-shadow:1px 0 0 var(--line), 6px 0 8px -6px rgba(20,24,31,.18)}
   .card-foot{padding:0 16px 16px}
   .card-top{padding:16px 16px 0}
+  .prod-strip{gap:8px}
+  .prod{padding:8px 6px 6px}
+  .prod b{font-size:.76rem}
+  .prod span{font-size:.7rem}
+  .buy-thumb{width:64px;height:64px}
 }
 @media (prefers-reduced-motion:reduce){
   *{transition:none !important;animation:none !important}

@@ -16,7 +16,7 @@ window.COUPANG_LINKS = {
   "drill-dewalt-dcf680": "https://link.coupang.com/a/jnKbFLxiGO",
 
   /* ② 원룸 제습기 3종 */
-  "dehum-lg-16": "https://link.coupang.com/a/jnKbFQTqzA",
+  "dehum-lg-20": "https://link.coupang.com/a/jnK5o8yCmO",
   "dehum-winix-16": "https://link.coupang.com/a/jnKbFVgMEe",
   "dehum-winix-12": "https://link.coupang.com/a/jnKbF0mh8C",
 
