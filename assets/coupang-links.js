@@ -28,7 +28,12 @@ window.COUPANG_LINKS = {
   /* ④ 원룸 난방기 3종 */
   "heat-ptc-2000": "https://link.coupang.com/a/jnKbGm4cxM",
   "heat-oil-1500": "https://link.coupang.com/a/jnKbGsXVAG",
-  "heat-conv-2000": "https://link.coupang.com/a/jnKbGzidZk"
+  "heat-conv-2000": "https://link.coupang.com/a/jnKbGzidZk",
+
+  /* ⑤ 가습기 3종 (2026-12-15 추가) */
+  "humid-winia-heat6": "https://link.coupang.com/a/jupqDn6OoC",
+  "humid-cuckoo-steam100": "https://link.coupang.com/a/jupqDf3aw0",
+  "humid-winia-wltm750": "https://link.coupang.com/a/juqCARQiSy"
 };
 
 /* 토스쇼핑 쉐어링크 링크 설정 파일
@@ -45,6 +50,9 @@ window.TOSS_LINKS = {
   "heat-ptc-2000": "",
   "heat-oil-1500": "",
   "heat-conv-2000": "",
+  "humid-winia-heat6": "",
+  "humid-cuckoo-steam100": "",
+  "humid-winia-wltm750": "",
   "drill-bosch-go3": "",
   "drill-makita-df001dw": "",
   "drill-dewalt-dcf680": "",
