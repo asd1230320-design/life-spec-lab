@@ -553,8 +553,8 @@ section[id]{scroll-margin-top:118px}
 .modal-x:hover{color:var(--ink)}
 .modal-x .x{font-size:16px; line-height:1}
 .modal-grid{display:grid; grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr); align-items:start}
-.modal-media{position:sticky; top:44px; align-self:start; background:var(--paper-2)}
-.modal-media img{width:100%; height:auto; aspect-ratio:4/5; object-fit:cover}
+.modal-media{position:relative; align-self:stretch; background:#FCFAF5; border-right:1px solid var(--line-soft)}
+.modal-media img{position:sticky; top:44px; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover}
 .modal-body{padding:clamp(20px,2.8vw,38px) clamp(20px,2.8vw,38px) clamp(22px,3vw,34px)}
 .m-eyebrow{font-size:11px; letter-spacing:.18em; color:var(--green)}
 .m-title{font-size:clamp(23px,2.6vw,32px); margin-top:12px; line-height:1.4}
@@ -598,8 +598,8 @@ section[id]{scroll-margin-top:118px}
 @media (max-width:820px){
   .modal-card{width:100%; height:100%; max-height:100%; margin:0; border:0}
   .modal-grid{grid-template-columns:1fr}
-  .modal-media{position:static}
-  .modal-media img{height:clamp(200px,38vh,300px); aspect-ratio:auto}
+  .modal-media{position:static; align-self:auto; border-right:0; background:var(--paper-2)}
+  .modal-media img{position:static; height:clamp(200px,38vh,300px); aspect-ratio:auto}
   .m-title{font-size:22px}
   .mblock{grid-template-columns:1fr; gap:4px}
   .mblock dt{padding-top:0}
