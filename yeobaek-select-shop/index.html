@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>여백 YEOBAEK — 브랜드·위탁판매자 파트너 허브 (데모 시안)</title>
-<meta name="description" content="여백 파트너 허브. 공식 제휴업체(무료 샘플 지원)와 일반 위탁 파트너(직접 구매·판매) 상품 카탈로그, 위탁판매자(크리에이터) 모집, 제조사 브랜드 입점 안내 데모 시안." />
+<meta name="description" content="여백 파트너 허브. 제품을 사지 않고 브랜드 공식 자료로 바로 판매하거나 직접 사서 후기를 올리는 크리에이터 판매 방식, 선택형 샘플(무료 샘플 지원·첫 구매 비용 환급), 상품 카탈로그, 브랜드 입점 안내 데모 시안." />
 <meta name="robots" content="noindex, nofollow" />
 <style>
 /* ---------- fonts (self-hosted, subset) ---------- */
@@ -386,25 +386,29 @@ section[id]{scroll-margin-top:118px}
   .zero .k{font-size:13.5px; margin-top:3px}
 }
 
-/* 두 갈래: 일반 위탁 → 실적 인증 → 샘플 라운지 */
-.ladder{
-  display:grid; grid-template-columns:1fr auto 1fr auto 1fr;
-  align-items:stretch; gap:clamp(8px,1.2vw,16px);
-  margin-top:clamp(34px,4.2vw,52px);
+/* 샘플 선택 (브랜드 선택형) */
+.sample-block{margin-top:clamp(36px,4.4vw,54px); padding-top:clamp(26px,3.2vw,40px); border-top:1px solid var(--line)}
+.sopts{
+  display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(12px,1.6vw,20px);
+  margin-top:clamp(22px,2.8vw,34px);
 }
-.ladder-step{border:1px solid var(--line); background:#FCFAF5; padding:clamp(18px,2.2vw,26px); display:flex; flex-direction:column}
-.ladder-step .ln{font-size:10.5px; letter-spacing:.18em; color:var(--terra); font-weight:500}
-.ladder-step h3{font-size:clamp(17px,1.7vw,20px); margin-top:10px; line-height:1.45}
-.ladder-step p{font-size:14px; color:var(--muted); margin-top:9px; line-height:1.85}
-.ladder-step--dark{background:var(--ink); border-color:var(--ink)}
-.ladder-step--dark .ln{color:#D9C3A4}
-.ladder-step--dark h3{color:#F7F3E9}
-.ladder-step--dark p{color:rgba(231,224,209,.78)}
-.ladder-arrow{display:grid; place-items:center; color:var(--line); font-size:15px}
-@media (max-width:860px){
-  .ladder{grid-template-columns:1fr; gap:0}
-  .ladder-arrow{padding:6px 0; transform:rotate(90deg); font-size:13px}
+.sopt{border:1px solid var(--line); background:#FCFAF5; padding:clamp(18px,2.2vw,26px); display:flex; flex-direction:column}
+.sopt--base{border-left:3px solid var(--green)}
+.sopt .sn{font-family:var(--serif); font-size:11.5px; letter-spacing:.16em; color:var(--terra)}
+.sopt h4{font-family:var(--serif); font-size:clamp(17px,1.8vw,20px); margin-top:10px; line-height:1.45; color:var(--ink)}
+.sopt p{font-size:14.5px; color:var(--muted); margin-top:9px; line-height:1.9; flex:1}
+.sopt .opt-tag{
+  align-self:flex-start; margin-top:16px; font-size:11px; letter-spacing:.06em;
+  color:var(--green); border:1px solid rgba(60,78,58,.3); padding:5px 10px; border-radius:999px;
 }
+@media (max-width:860px){ .sopts{grid-template-columns:1fr} }
+
+/* 브랜드 입점: 운영 방식 */
+.model{margin-top:clamp(38px,4.6vw,60px); padding-top:clamp(28px,3.4vw,42px); border-top:1px solid var(--line)}
+.model-head{display:flex; align-items:flex-end; justify-content:space-between; gap:20px; flex-wrap:wrap}
+.model-head h3{font-size:clamp(21px,2.5vw,30px); line-height:1.44; margin-top:12px}
+.model-head .aside{font-size:13.5px; color:var(--muted); padding-bottom:4px}
+.model > .options{margin-top:clamp(24px,3vw,36px)}
 
 /* 판매는 본인 방식대로 */
 .freeway{
@@ -655,13 +659,13 @@ section[id]{scroll-margin-top:118px}
     <a class="door" href="#brands">
       <span class="dn">01 / 제조사 · 브랜드</span>
       <h2>좋은 물건을<br />팔리는 물건으로</h2>
-      <p>상세페이지와 릴스, 공구까지. 고정된 조건 없이 제품과 상황에 맞춰 협의합니다. 크리에이터가 자기 방식으로 소개할 수 있도록 가이드도 함께 만듭니다.</p>
+      <p>브랜드가 주신 공식 상세페이지와 홍보 영상만으로 판매자가 제품을 사지 않고 바로 팔 수 있습니다. 직접 촬영할 때도 미리 검사받지 않고, 정해 주신 금지 문구만 지킵니다.</p>
       <span class="go">브랜드 입점 안내 <i aria-hidden="true">→</i></span>
     </a>
     <a class="door door--ink" href="#creators">
       <span class="dn">02 / 위탁판매자 · 크리에이터</span>
       <h2>내 계정으로 소개하고,<br />수수료를 받습니다</h2>
-      <p>재고 0 · 포장 0 · 배송 0. 일반 위탁으로 시작해 실적을 쌓으면 공식 제휴 브랜드 무료 샘플 라운지가 열립니다.</p>
+      <p>재고 0 · 포장 0 · 배송 0. 제품을 사지 않고 브랜드가 주신 자료로 바로 팔거나, 직접 사서 후기를 올립니다. 미리 검사받을 것도 없습니다.</p>
       <span class="go">위탁판매자 모집 보기 <i aria-hidden="true">→</i></span>
     </a>
   </section>
@@ -683,7 +687,7 @@ section[id]{scroll-margin-top:118px}
           <span class="track-name">공식 제휴업체</span>
           <span class="track-pill">무료 샘플 지원</span>
         </span>
-        <span class="track-desc">여백과 협약된 공식 제휴 브랜드. 판매 실적이 확인된 크리에이터에게 무료 샘플을 지원합니다.</span>
+        <span class="track-desc">여백과 협약된 공식 제휴 브랜드. 원하시면 무료 샘플을 먼저 받아 써 보고 소개합니다.</span>
         <span class="track-foot"><span class="track-count" data-count="official">5개 상품</span><span class="track-mark" aria-hidden="true">선택됨</span></span>
       </button>
 
@@ -691,9 +695,9 @@ section[id]{scroll-margin-top:118px}
         <span class="track-top">
           <span class="track-ico" aria-hidden="true">📦</span>
           <span class="track-name">일반 위탁 파트너</span>
-          <span class="track-pill">직접 구매 · 판매</span>
+          <span class="track-pill">무료 샘플 없음</span>
         </span>
-        <span class="track-desc">크리에이터가 필요한 제품을 직접 구매해 실사용 후 소개하는 위탁 브랜드.</span>
+        <span class="track-desc">무료 샘플 없이 브랜드 공식 자료로 바로 판매하거나, 직접 사서 후기를 올리는 위탁 브랜드.</span>
         <span class="track-foot"><span class="track-count" data-count="general">5개 상품</span><span class="track-mark" aria-hidden="true">선택됨</span></span>
       </button>
     </div>
@@ -703,6 +707,7 @@ section[id]{scroll-margin-top:118px}
 
     <p class="note-line">
       <b>상품을 누르면 위탁판매자용 상세 보기가 열립니다.</b> 제품 특장점 · 타깃 고객 · 숏폼 촬영 포인트 · 정산·배송 방식을 한 화면에서 확인하세요.<br />
+      모든 상품은 브랜드가 주신 공식 자료로 제품을 사지 않고 바로 판매하거나, 직접 사서 촬영·후기로 자유롭게 소개할 수 있습니다.<br />
       * 데모 시안입니다. 표시된 브랜드·상품·가격은 실제 계약 전 예시이며, 정산·수수료 조건은 협의로 정해집니다.
     </p>
   </section>
@@ -720,7 +725,7 @@ section[id]{scroll-margin-top:118px}
     <div class="creator-lead reveal">
       <div>
         <p>이미 쓰고 있는 것을 소개하는 사람을 찾습니다. 사입도, 포장도, 배송도 없습니다. <b>내 계정에서 좋은 물건을 소개하면, 나머지는 여백이 처리합니다.</b></p>
-        <p>팔리지 않아도 손해가 없고, 팔리면 남는 구조입니다. 처음부터 큰 계정이어야 할 이유도 없습니다.</p>
+        <p>제품을 사지 않고 브랜드가 주신 자료만으로 바로 팔 수도 있고, 직접 사서 써 보고 내 방식대로 소개할 수도 있습니다. 미리 검사받을 것도 없습니다.</p>
       </div>
       <p class="note">
         <b>재고·포장 부담 0원.</b><br />
@@ -743,58 +748,73 @@ section[id]{scroll-margin-top:118px}
       </div>
     </div>
 
-    <!-- 두 갈래 -->
-    <div class="ladder reveal">
-      <div class="ladder-step">
-        <p class="ln">START</p>
-        <h3>일반 위탁으로 시작</h3>
-        <p>필요한 제품을 직접 구매해 써 보고, 내 계정에 맞는 것만 소개합니다. 구매 비용 외에 재고·포장·배송 부담이 없습니다.</p>
-      </div>
-      <div class="ladder-arrow" aria-hidden="true">→</div>
-      <div class="ladder-step">
-        <p class="ln">STEP UP</p>
-        <h3>실적 인증</h3>
-        <p>내 링크로 확인되는 판매 실적이 쌓이면, 여백이 실적 크리에이터로 등록합니다.</p>
-      </div>
-      <div class="ladder-arrow" aria-hidden="true">→</div>
-      <div class="ladder-step ladder-step--dark">
-        <p class="ln">OPEN</p>
-        <h3>공식 제휴 무료 샘플 라운지</h3>
-        <p>공식 제휴업체의 신제품을 무료로 받아 먼저 써 보고, 소개할 상품을 고릅니다.</p>
-      </div>
-    </div>
-
-    <!-- 판매는 본인 방식대로 -->
+    <!-- 파는 방법 두 가지 -->
     <div class="freeway reveal">
       <div class="freeway-head">
         <div>
-          <p class="eyebrow eyebrow--ink">Selling, your way</p>
-          <h3>제품은 여백이 고르고,<br /><em>파는 방식은 크리에이터 몫입니다.</em></h3>
+          <p class="eyebrow eyebrow--ink">How to sell</p>
+          <h3>제품은 여백이 고르고,<br /><em>파는 방법도 크리에이터가 고릅니다.</em></h3>
         </div>
         <div class="quote-box">
-          <p><b>검증된 제품은 여백이 선별해 옵니다.</b> 촬영·홍보는 크리에이터님만의 방식대로 자유롭게 진행하시고, 참고하실 제품별 핵심 포인트·숏폼 가이드는 여백이 함께 제공합니다.</p>
+          <p><b>두 가지 방법 중 편한 쪽을 고르세요.</b> 제품을 사지 않고 브랜드가 주신 설명과 영상으로 바로 판매하거나, 직접 사서 후기를 올릴 수 있습니다. 어느 쪽이든 <b>미리 검사받지 않고</b> 자유롭게 올립니다.</p>
           <p class="who">— 여백 위탁판매 안내</p>
         </div>
       </div>
 
       <div class="options">
         <div class="option">
-          <p class="on">01</p>
-          <h4>제조사 공식 상세페이지 그대로</h4>
-          <p>홍보·판매 시 제조사가 제공한 공식 상세페이지를 그대로 활용하셔도 됩니다. 제품 이미지와 설명이 준비되어 있어 바로 시작할 수 있습니다.</p>
-          <span class="opt-tag">공식 상세페이지 제공</span>
+          <p class="on">방법 01</p>
+          <h4>제품을 사지 않고 바로 판매</h4>
+          <p>브랜드가 주신 공식 상세페이지와 홍보 영상, 사진을 그대로 올려 판매합니다. 제품을 사지 않고도 바로 시작할 수 있고, 브랜드가 주신 자료를 그대로 쓰기 때문에 따로 검사받을 것이 없습니다.</p>
+          <span class="opt-tag">구매 0원 · 바로 판매</span>
         </div>
         <div class="option">
-          <p class="on">02</p>
-          <h4>직접 써 본 후기·사진으로</h4>
-          <p>직접 사용해 본 후기·사진을 담아 자유롭게 구성하셔도 됩니다. 내 계정의 말투와 장면으로 소개할 때 반응이 다릅니다.</p>
-          <span class="opt-tag">자유 구성</span>
+          <p class="on">방법 02</p>
+          <h4>직접 사서 후기 올리기</h4>
+          <p>제품을 직접 구매하거나 샘플로 받아 써 보고 후기와 사진, 영상을 만듭니다. 미리 검사받지 않고 자유롭게 올리며, 입점할 때 브랜드가 정해 준 금지 문구만 지킵니다.</p>
+          <span class="opt-tag">자유롭게 제작 · 미리 검사 없음</span>
         </div>
+      </div>
+
+      <div class="guide-strip">
+        <p class="gs-t">금지 문구만 지켜 주세요</p>
+        <p>입점할 때 브랜드가 정해 주는 <b>금지 문구 3~5가지</b>(과장 문구, 최저가를 깨는 문구 등)만 지키면 됩니다. 그 외에는 미리 검사받지 않고 자유롭게 올리시면 됩니다.</p>
       </div>
 
       <div class="guide-strip">
         <p class="gs-t">제품별 핵심 포인트 · 숏폼 가이드</p>
         <p>무엇을 먼저 보여주면 좋은지, 어떤 장면이 잘 붙는지 — 제품마다 참고할 포인트를 여백이 정리해 드립니다. 정해진 형식은 없으니 그대로 따라 하실 필요는 없습니다.</p>
+      </div>
+    </div>
+
+    <!-- 샘플 선택 -->
+    <div class="sample-block reveal">
+      <div class="flow-head">
+        <div>
+          <p class="eyebrow eyebrow--ink">Sample</p>
+          <h3>무료 샘플은 강요하지 않습니다.<br />브랜드가 세 가지 중 고릅니다.</h3>
+        </div>
+        <p class="aside">무료 샘플이 없어도 판매는 바로 시작됩니다</p>
+      </div>
+      <div class="sopts">
+        <div class="sopt sopt--base">
+          <p class="sn">기본</p>
+          <h4>무료 샘플 없음</h4>
+          <p>브랜드가 주는 공식 상세페이지와 홍보 영상만으로 판매를 시작합니다. 크리에이터가 필요하면 제품을 직접 사서 써 보고 소개합니다.</p>
+          <span class="opt-tag">제품 구매 없이 바로 판매</span>
+        </div>
+        <div class="sopt">
+          <p class="sn">선택 1</p>
+          <h4>무료 샘플 지원</h4>
+          <p>여백과 공식 제휴를 맺은 브랜드가 무료 샘플을 보내 드립니다. 먼저 써 보고 소개할 상품을 고릅니다.</p>
+          <span class="opt-tag">공식 제휴업체</span>
+        </div>
+        <div class="sopt">
+          <p class="sn">선택 2</p>
+          <h4>첫 구매 비용 돌려받기</h4>
+          <p>직접 먼저 구매해 후기를 올리고, 일정 수량 이상 판매되면 첫 구매 비용을 정산할 때 돌려드립니다.</p>
+          <span class="opt-tag">일정 수량 판매 시 환급</span>
+        </div>
       </div>
     </div>
 
@@ -823,8 +843,8 @@ section[id]{scroll-margin-top:118px}
       <div class="ccard">
         <p class="n">04</p>
         <h3>처음부터 큰 계정일 필요는 없습니다</h3>
-        <p>팔로워 수보다 소개하는 방식이 중요합니다. 작은 계정도 실제로 써 본 후기가 쌓이면 판매가 이어집니다.</p>
-        <span class="tag">실사용 후기 기반</span>
+        <p>팔로워 수보다 소개하는 방식이 중요합니다. 브랜드가 주신 자료로 바로 올리거나, 직접 써 본 후기를 꾸준히 올리면 작은 계정도 판매가 이어집니다.</p>
+        <span class="tag">공식 자료 · 직접 쓴 후기</span>
       </div>
     </div>
 
@@ -864,11 +884,72 @@ section[id]{scroll-margin-top:118px}
       <div class="prow"><dt>최소 수량</dt><dd><b>부담 없는 소량 테스트</b>부터 시작합니다. 판매 데이터를 본 뒤 확대합니다.</dd></div>
       <div class="prow"><dt>정산</dt><dd>정산 주기와 방식은 협의해 정합니다. 세금계산서 기준으로 반품·교환분을 정리해 명세와 함께 보냅니다.</dd></div>
       <div class="prow"><dt>배송 · CS</dt><dd>출고·포장·소비자 응대는 당사가 맡습니다. <b>위탁판매분은 제조사 직배송</b>으로 처리하고, 불량·오배송은 제조사와 함께 대응합니다.</dd></div>
-      <div class="prow"><dt>콘텐츠</dt><dd>촬영과 상세페이지, 릴스를 당사가 제작합니다. 크리에이터가 자기 방식으로 소개할 수 있도록 <b>제품별 핵심 포인트·숏폼 가이드</b>도 함께 만듭니다. 제작물의 이미지 사용 범위는 별도 합의서로 정합니다.</dd></div>
+      <div class="prow"><dt>콘텐츠</dt><dd>브랜드가 <b>공식 상세페이지·홍보 영상·사진</b>을 주시면, 판매자가 제품을 사지 않고 그대로 올려 바로 판매를 시작합니다. 직접 사서 촬영할 때도 <b>미리 검사하지 않고</b> 자유롭게 올리며, 입점하실 때 정해 주신 <b>금지 문구(3~5가지)</b>만 지킵니다. 원하시면 촬영·상세페이지·릴스 제작을 당사가 맡을 수도 있습니다.</dd></div>
+      <div class="prow"><dt>샘플</dt><dd><b>무료 샘플을 강요하지 않습니다.</b> 공식 상세페이지와 홍보 영상만 주셔도 판매가 가능하며, 원하실 때만 아래 세 가지 중 하나를 고르시면 됩니다.</dd></div>
       <div class="prow"><dt>표시사항</dt><dd>제품 표시(원재료·소비기한·제조원 등)는 제조사 제공 정보를 그대로 게시합니다. <b>임의로 고치지 않습니다.</b></dd></div>
       <div class="prow"><dt>독점 여부</dt><dd><b>비독점</b>이 기본입니다. 채널·지역 단위 독점은 물량과 기간을 정해 협의합니다.</dd></div>
     </dl>
     <p class="note-line reveal">* 위 조건은 협업 제안을 위한 초안이며, 품목과 재고에 따라 달라집니다.</p>
+
+    <div class="model reveal">
+      <div class="model-head">
+        <div>
+          <p class="eyebrow eyebrow--ink">How it runs</p>
+          <h3>판매자는 두 가지 방법 중 고르고,<br />샘플은 브랜드가 고릅니다.</h3>
+        </div>
+        <p class="aside">미리 검사 없음 · 샘플 강요 없음</p>
+      </div>
+
+      <div class="options">
+        <div class="option">
+          <p class="on">방법 01</p>
+          <h4>제품을 사지 않고 바로 판매</h4>
+          <p>브랜드가 주신 공식 상세페이지·홍보 영상·사진을 그대로 활용합니다. 판매자가 제품을 사지 않고도 바로 시작할 수 있고, 브랜드가 주신 자료를 그대로 쓰기 때문에 따로 검사할 것이 없습니다.</p>
+          <span class="opt-tag">공식 자료만 주시면 시작</span>
+        </div>
+        <div class="option">
+          <p class="on">방법 02</p>
+          <h4>직접 사서 촬영·후기 작성</h4>
+          <p>판매자가 직접 구매하거나 샘플로 받아 실제로 써 보고 후기와 사진, 영상을 만듭니다. 미리 검사하지 않고 자유롭게 올리며, 입점하실 때 정해 주신 금지 문구만 지킵니다.</p>
+          <span class="opt-tag">금지 문구 3~5가지만</span>
+        </div>
+      </div>
+
+      <div class="guide-strip">
+        <p class="gs-t">브랜드가 전달해 주실 것</p>
+        <p>공식 상세페이지·홍보 영상·사진, 그리고 <b>금지 문구 3~5가지</b>(과장 문구, 최저가를 깨는 문구 등)입니다. 그 외에는 미리 검사할 것도, 매번 확인할 것도 없습니다.</p>
+      </div>
+
+      <div class="sample-block">
+        <div class="flow-head">
+          <div>
+            <p class="eyebrow eyebrow--ink">Sample — optional</p>
+            <h3>샘플은 강요하지 않습니다.<br />원하실 때만 고르세요.</h3>
+          </div>
+          <p class="aside">기본은 무료 샘플 없음</p>
+        </div>
+        <div class="sopts">
+          <div class="sopt sopt--base">
+            <p class="sn">기본</p>
+            <h4>무료 샘플 없음</h4>
+            <p>공식 상세페이지와 홍보 영상만 주셔도 판매자가 제품을 사지 않고 바로 판매를 시작합니다. 판매자가 필요하면 직접 구매합니다.</p>
+            <span class="opt-tag">샘플 부담 없음</span>
+          </div>
+          <div class="sopt">
+            <p class="sn">선택 1</p>
+            <h4>무료 샘플 지원</h4>
+            <p>공식 제휴를 맺고 저희 크리에이터에게 무료 샘플을 보내 드립니다. 받아 본 판매자가 소개합니다.</p>
+            <span class="opt-tag">공식 제휴업체</span>
+          </div>
+          <div class="sopt">
+            <p class="sn">선택 2</p>
+            <h4>첫 구매 비용 돌려주기</h4>
+            <p>판매자가 먼저 구매해 홍보하고, 일정 수량 이상 판매되면 첫 구매 비용을 정산할 때 돌려드립니다.</p>
+            <span class="opt-tag">일정 수량 판매 시 환급</span>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="flow reveal">
       <div class="flow-head">
@@ -948,7 +1029,7 @@ section[id]{scroll-margin-top:118px}
   var CAT = { kitchen:'주방', living:'리빙', beauty:'뷰티', baby:'육아', camp:'캠핑', pet:'반려', food:'식품' };
   var TRACK = {
     official: { name:'공식 제휴업체', badge:'무료 샘플 지원 · 공식 제휴', cls:'official' },
-    general:  { name:'일반 위탁 파트너', badge:'일반 위탁 · 직접 구매', cls:'general' }
+    general:  { name:'일반 위탁 파트너', badge:'무료 샘플 없음 · 자유롭게 판매', cls:'general' }
   };
 
   var PRODUCTS = [
@@ -971,7 +1052,7 @@ section[id]{scroll-margin-top:118px}
       ship:'제조사 직배송 (주문 후 출고)',
       payout:'구매 확정 후 협의된 주기',
       fee:'판매 실적 기준 협의',
-      sample:'판매 실적 인증 시 무료 샘플'
+      sample:'선택형 무료 샘플 지원'
     },
     {
       id:'miyeok', track:'official', cat:'food', brand:'바다편지', name:'해풍에 말린 기장 미역 400g',
@@ -992,7 +1073,7 @@ section[id]{scroll-margin-top:118px}
       ship:'제조사 직배송 (주문 후 출고)',
       payout:'구매 확정 후 협의된 주기',
       fee:'판매 실적 기준 협의',
-      sample:'판매 실적 인증 시 무료 샘플'
+      sample:'선택형 무료 샘플 지원'
     },
     {
       id:'tea', track:'official', cat:'food', brand:'차담', name:'화개 야생 녹차 세작 80g',
@@ -1013,7 +1094,7 @@ section[id]{scroll-margin-top:118px}
       ship:'제조사 직배송 (주문 후 출고)',
       payout:'구매 확정 후 협의된 주기',
       fee:'판매 실적 기준 협의',
-      sample:'판매 실적 인증 시 무료 샘플'
+      sample:'선택형 무료 샘플 지원'
     },
     {
       id:'pan', track:'official', cat:'kitchen', brand:'쇠골', name:'무쇠 주물 프라이팬 24cm',
@@ -1034,7 +1115,7 @@ section[id]{scroll-margin-top:118px}
       ship:'제조사 직배송 (주문 후 출고)',
       payout:'구매 확정 후 협의된 주기',
       fee:'판매 실적 기준 협의',
-      sample:'판매 실적 인증 시 무료 샘플'
+      sample:'선택형 무료 샘플 지원'
     },
     {
       id:'cushion', track:'official', cat:'living', brand:'오후결', name:'린넨 워시 쿠션커버 45×45',
@@ -1055,7 +1136,7 @@ section[id]{scroll-margin-top:118px}
       ship:'제조사 직배송 (주문 후 출고)',
       payout:'구매 확정 후 협의된 주기',
       fee:'판매 실적 기준 협의',
-      sample:'판매 실적 인증 시 무료 샘플'
+      sample:'선택형 무료 샘플 지원'
     },
     {
       id:'babybath', track:'general', cat:'baby', brand:'느린목욕', name:'베이비 젠틀 바스 250ml',
@@ -1076,7 +1157,7 @@ section[id]{scroll-margin-top:118px}
       ship:'제조사 직배송 (주문 후 출고)',
       payout:'구매 확정 후 협의된 주기',
       fee:'판매가 대비 협의',
-      sample:'직접 구매 후 판매 (샘플 없음)'
+      sample:'무료 샘플 없음 · 공식 자료 판매 또는 직접 구매'
     },
     {
       id:'doenjang', track:'general', cat:'food', brand:'장독마을', name:'4대째 항아리 된장 1kg',
@@ -1097,7 +1178,7 @@ section[id]{scroll-margin-top:118px}
       ship:'제조사 직배송 (주문 후 출고)',
       payout:'구매 확정 후 협의된 주기',
       fee:'판매가 대비 협의',
-      sample:'직접 구매 후 판매 (샘플 없음)'
+      sample:'무료 샘플 없음 · 공식 자료 판매 또는 직접 구매'
     },
     {
       id:'yuja', track:'general', cat:'food', brand:'유자숲', name:'무농약 거제 유자청 2kg',
@@ -1118,7 +1199,7 @@ section[id]{scroll-margin-top:118px}
       ship:'제조사 직배송 (주문 후 출고)',
       payout:'구매 확정 후 협의된 주기',
       fee:'판매가 대비 협의',
-      sample:'직접 구매 후 판매 (샘플 없음)'
+      sample:'무료 샘플 없음 · 공식 자료 판매 또는 직접 구매'
     },
     {
       id:'lantern', track:'general', cat:'camp', brand:'밤숲', name:'충전식 캠핑 랜턴',
@@ -1139,7 +1220,7 @@ section[id]{scroll-margin-top:118px}
       ship:'제조사 직배송 (주문 후 출고)',
       payout:'구매 확정 후 협의된 주기',
       fee:'판매가 대비 협의',
-      sample:'직접 구매 후 판매 (샘플 없음)'
+      sample:'무료 샘플 없음 · 공식 자료 판매 또는 직접 구매'
     },
     {
       id:'petbowl', track:'general', cat:'pet', brand:'천천히식탁', name:'반려동물 도자기 식기 세트',
@@ -1160,7 +1241,7 @@ section[id]{scroll-margin-top:118px}
       ship:'제조사 직배송 (주문 후 출고)',
       payout:'구매 확정 후 협의된 주기',
       fee:'판매가 대비 협의',
-      sample:'직접 구매 후 판매 (샘플 없음)'
+      sample:'무료 샘플 없음 · 공식 자료 판매 또는 직접 구매'
     }
   ];
 
@@ -1279,7 +1360,7 @@ section[id]{scroll-margin-top:118px}
           '<p class="m-badges"><span class="pbadge pbadge--' + t.cls + '">' + t.badge + '</span></p>' +
           '<p class="m-one">' + p.one + '</p>' +
           '<p class="m-price"><span>판매가 예시</span><b>' + p.price + '</b></p>' +
-          '<p class="m-free"><b>검증된 제품은 여백이 선별해 옵니다.</b> 촬영·홍보는 크리에이터님만의 방식대로 자유롭게 진행하시고, 참고하실 제품별 핵심 포인트·숏폼 가이드는 여백이 함께 제공합니다.</p>' +
+          '<p class="m-free"><b>검증된 제품은 여백이 선별해 옵니다.</b> 브랜드가 주신 공식 상세페이지·홍보 영상으로 제품을 사지 않고 바로 소개하거나, 직접 사서 후기를 올리세요. 어느 쪽이든 미리 검사받지 않고 자유롭게 올리실 수 있습니다.</p>' +
 
           '<dl class="mblocks">' +
             '<div class="mblock"><dt>제품 특장점</dt><dd>' + listHTML(p.features) + '</dd></div>' +
@@ -1291,8 +1372,9 @@ section[id]{scroll-margin-top:118px}
           '<div class="mguide">' +
             '<p class="h">여백이 함께 드리는 것</p>' +
             '<ul>' +
+              '<li><b>브랜드 공식 상세페이지 · 홍보 영상 · 사진</b> — 그대로 올리시면 제품을 사지 않고도 바로 판매할 수 있습니다.</li>' +
+              '<li><b>금지 문구 안내</b> — 입점 브랜드가 정한 3~5가지(과장 문구, 최저가를 깨는 문구 등)만 지켜 주세요. 미리 검사받을 것은 없습니다.</li>' +
               '<li><b>제품별 핵심 포인트 · 숏폼 가이드</b> — 무엇을 먼저 보여줄지 정리해 드립니다. 참고만 하세요.</li>' +
-              '<li><b>제조사 공식 상세페이지 원본</b> — 그대로 활용하셔도 됩니다.</li>' +
               '<li><b>직접 사용한 후기 · 사진</b> — 새로 구성하셔도 됩니다. 형식은 자유입니다.</li>' +
             '</ul>' +
           '</div>' +
