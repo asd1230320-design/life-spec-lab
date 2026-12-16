@@ -12,59 +12,77 @@
 @font-face{font-family:'Pretendard Variable';src:url('assets/fonts/Pretendard-SemiBold.woff2') format('woff2');font-weight:600 900;font-display:swap}
 :root{--bg:#f7f4ee;--paper:#fbf9f4;--ink:#26231e;--muted:#6b6459;--line:#dcd5c7;--sage:#7d8b74;--green:#3c4e3a;--dark:#26241f}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'Pretendard Variable',Pretendard,system-ui,sans-serif;line-height:1.7;word-break:keep-all}
-a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-h1,h2,h3,.serif{font-family:'Noto Serif KR',serif;font-weight:600;line-height:1.35;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Pretendard Variable',Pretendard,system-ui,sans-serif;line-height:1.75;letter-spacing:-.01em;font-size:17px;word-break:keep-all}
+::selection{background:#d8dfcd}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,4vw,36px)}
+h1,h2,h3,.serif{font-family:'Noto Serif KR',serif;font-weight:600;line-height:1.35;letter-spacing:-.02em;margin:0}
 .eyebrow{letter-spacing:.2em;font-size:12px;color:var(--green);font-weight:700;margin:0 0 14px}
-.btn{display:inline-block;padding:14px 26px;border:1px solid var(--dark);border-radius:999px;font-weight:700;background:var(--dark);color:#fff}
-.btn.light{background:transparent;color:var(--ink)}.btn:hover{opacity:.88}
-header{position:sticky;top:0;z-index:10;background:rgba(247,244,238,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
-.nav{display:flex;align-items:center;gap:34px;height:72px}
-.logo{font-family:'Noto Serif KR',serif;font-size:26px;font-weight:600;letter-spacing:.12em}
+.btn{display:inline-block;padding:15px 30px;border:1px solid var(--dark);border-radius:999px;font-weight:700;background:var(--dark);color:#fff;box-shadow:0 12px 26px rgba(38,36,31,.14);transition:transform .2s ease,box-shadow .2s ease;cursor:pointer;font-family:inherit;font-size:16px}
+.btn.light{background:rgba(251,249,244,.6);color:var(--ink);box-shadow:none}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(38,36,31,.18)}
+header{position:sticky;top:0;z-index:100;background:rgba(247,244,238,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(8px);box-shadow:0 10px 30px rgba(60,52,38,.06)}
+.nav{display:flex;align-items:center;gap:34px;height:76px;position:relative;z-index:2}
+.logo{font-family:'Noto Serif KR',serif;font-size:26px;font-weight:600;letter-spacing:.12em;position:relative;z-index:2}
 .logo small{font-family:'Pretendard Variable',sans-serif;font-size:11px;letter-spacing:.34em;color:var(--muted);margin-left:8px}
-.menu{display:flex;gap:28px;margin-left:auto;font-weight:500}
-.menu a:hover{text-decoration:underline;text-underline-offset:6px}.nav .btn{padding:11px 20px}
-.hero{padding:84px 0 72px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(34px,4.6vw,56px)}.hero p{font-size:18px;color:#4c473e;max-width:34em}
+.menu{display:flex;gap:28px;margin-left:auto;font-weight:500;position:relative;z-index:2;pointer-events:auto}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:10px 8px;margin:-10px -8px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.menu a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero{padding:clamp(64px,9vw,116px) 0 clamp(56px,8vw,96px)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,60px);line-height:1.28}
+.hero p{font-size:clamp(17px,1.6vw,19px);color:#4c473e;max-width:34em;margin-top:22px}
 .hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.hero img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
-section{padding:76px 0;border-top:1px solid var(--line)}
-section h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:14px}
-.lead{color:#4c473e;font-size:17px;max-width:46em;margin:0 0 36px}
+.hero img{border-radius:24px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:0 30px 60px rgba(60,52,38,.18)}
+section{padding:clamp(64px,9vw,110px) 0;border-top:1px solid var(--line);scroll-margin-top:96px}
+section h2{font-size:clamp(30px,3.8vw,44px);margin-bottom:14px}
+.lead{color:#4c473e;font-size:clamp(16px,1.5vw,18px);max-width:46em;margin:0 0 44px}
 .group-title{display:flex;align-items:baseline;gap:12px;margin:40px 0 6px}
 .group-title h3{font-size:22px}.group-title span{color:var(--muted);font-size:14px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:20px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.card img{aspect-ratio:4/3;object-fit:cover;width:100%;background:#e9e3d3}.card-body{padding:18px 20px 20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(60,52,38,.08);transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 26px 52px rgba(60,52,38,.14)}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%;background:#e9e3d3}
+.card-body{padding:22px 24px 24px}
 .badge{display:inline-block;font-size:12px;font-weight:700;color:var(--green);border:1px solid var(--sage);border-radius:999px;padding:2px 10px;margin-bottom:10px}
 .badge.gray{color:var(--muted);border-color:var(--line)}
-.card h4{margin:0 0 4px;font-size:18px}.brand{color:var(--muted);font-size:14px}
-.desc{color:#4c473e;font-size:15px;margin:8px 0 12px}.price{font-weight:700}
+.card h4{margin:0 0 4px;font-size:19px}.brand{color:var(--muted);font-size:14px}
+.desc{color:#4c473e;font-size:15px;margin:8px 0 12px}.price{font-family:'Noto Serif KR',serif;font-size:18px;font-weight:700}
 .cards2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:28px 0}
-.box{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(26px,3vw,36px);box-shadow:0 18px 40px rgba(60,52,38,.07)}
 .box .num{color:var(--green);font-weight:700;letter-spacing:.14em;font-size:13px}
 .box h3{font-size:23px;margin:10px 0}.box p{color:#4c473e;margin:0}
-.points{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:28px 0}
-.point{border-top:2px solid var(--sage);padding-top:18px}.point h3{font-size:21px;margin-bottom:8px}.point p{color:#4c473e;margin:0}
-.sample{background:var(--dark);color:#f2efe6;border-radius:20px;padding:40px;margin:44px 0 36px}
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:28px 0}
+.point{border-top:2px solid var(--sage);padding-top:22px}.point h3{font-size:21px;margin-bottom:8px}.point p{color:#4c473e;margin:0}
+.sample{background:var(--dark);color:#f2efe6;border-radius:24px;padding:clamp(30px,5vw,52px);margin:44px 0 36px;box-shadow:0 30px 60px rgba(38,36,31,.22)}
 .sample h3{font-size:clamp(24px,3vw,34px)}.sample .sub{color:#cfc9b8;margin:10px 0 28px}
 .sample-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.choice{background:#33302a;border:1px solid #4a463d;border-radius:16px;padding:26px}
+.choice{background:#33302a;border:1px solid #4a463d;border-radius:18px;padding:28px;transition:border-color .2s ease,transform .2s ease}
+.choice:hover{border-color:var(--sage);transform:translateY(-3px)}
 .choice .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;color:#cdd6c2;border:1px solid var(--sage);border-radius:999px;padding:2px 10px;margin-bottom:14px}
 .choice h4{font-family:'Noto Serif KR',serif;font-size:22px;margin:0 0 10px}
 .choice p{color:#ddd8ca;margin:0;font-size:15px}.note{color:var(--muted);font-size:14px}
-footer{border-top:1px solid var(--line);padding:64px 0 48px;background:var(--paper)}
-footer h2{font-size:30px;margin-bottom:12px}.foot-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px}
-.small{color:var(--muted);font-size:14px;margin-top:36px;border-top:1px solid var(--line);padding-top:20px}
-@media(max-width:860px){.menu{display:none}.hero-grid,.cards2,.foot-grid{grid-template-columns:1fr}.grid,.points,.sample-grid{grid-template-columns:1fr}.hero{padding:52px 0}.sample{padding:28px 22px}}
-/* Premium polish — final standard design (see DESIGN.md) */ body{line-height:1.75;letter-spacing:-.01em;font-size:17px} ::selection{background:#d8dfcd} a:focus-visible{outline:2px solid var(--sage);outline-offset:3px;border-radius:4px} .wrap{padding:0 clamp(20px,4vw,36px)} h1,h2,h3{letter-spacing:-.02em} header{box-shadow:0 10px 30px rgba(60,52,38,.06)} .nav{height:76px} .btn{padding:15px 30px;box-shadow:0 12px 26px rgba(38,36,31,.14);transition:transform .2s ease,box-shadow .2s ease,opacity .2s ease} .btn:hover{opacity:1;transform:translateY(-2px);box-shadow:0 16px 32px rgba(38,36,31,.18)} .btn.light{box-shadow:none;background:rgba(251,249,244,.6)} .hero{padding:clamp(64px,9vw,116px) 0 clamp(56px,8vw,96px)} .hero h1{font-size:clamp(34px,5vw,60px);line-height:1.28} .hero p{font-size:clamp(17px,1.6vw,19px);margin-top:22px} .hero img{border-radius:24px;box-shadow:0 30px 60px rgba(60,52,38,.18)} section{padding:clamp(64px,9vw,110px) 0} section h2{font-size:clamp(30px,3.8vw,44px)} .lead{font-size:clamp(16px,1.5vw,18px);margin-bottom:44px} .grid{gap:26px} .card{border-radius:18px;box-shadow:0 18px 40px rgba(60,52,38,.08);transition:transform .25s ease,box-shadow .25s ease} .card:hover{transform:translateY(-4px);box-shadow:0 26px 52px rgba(60,52,38,.14)} .card-body{padding:22px 24px 24px} .card h4{font-size:19px}.price{font-family:'Noto Serif KR',serif;font-size:18px} .box{border-radius:18px;padding:clamp(26px,3vw,36px);box-shadow:0 18px 40px rgba(60,52,38,.07)} .points{gap:28px}.point{padding-top:22px} .sample{border-radius:24px;padding:clamp(30px,5vw,52px);box-shadow:0 30px 60px rgba(38,36,31,.22)} .choice{border-radius:18px;padding:28px;transition:border-color .2s ease,transform .2s ease} .choice:hover{border-color:var(--sage);transform:translateY(-3px)} footer{padding:clamp(56px,8vw,88px) 0 52px} @media(max-width:1024px){.grid{grid-template-columns:repeat(2,1fr)}} @media(max-width:860px){.hero-grid,.cards2,.points,.sample-grid,.foot-grid{grid-template-columns:1fr}.nav{flex-wrap:wrap;height:auto;padding:14px 0 10px;gap:10px 18px}.menu{display:flex;order:3;width:100%;margin-left:0;gap:22px;font-size:15px;padding-top:8px;border-top:1px solid var(--line)}.logo{font-size:23px}.nav .btn{margin-left:auto;padding:10px 18px}.hero-btns .btn{flex:1;text-align:center}} @media(max-width:640px){.grid{grid-template-columns:1fr}body{font-size:16px}.hero h1{font-size:33px}section h2{font-size:29px}.card-body{padding:20px}.sample{padding:28px 22px}.choice{padding:24px}} /* Nav click fix: tap targets + stacking (design unchanged, see DESIGN.md) */ header{z-index:100} .nav{position:relative;z-index:2} .logo,.menu,.nav .btn{position:relative;z-index:2;pointer-events:auto} .menu a{display:inline-flex;align-items:center;min-height:44px;padding:10px 8px;margin:-10px -8px;-webkit-tap-highlight-color:transparent;touch-action:manipulation} section,footer{scroll-margin-top:96px} @media(max-width:860px){.menu{position:relative;z-index:3;pointer-events:auto}.menu a{flex:1;justify-content:center;min-height:48px;padding:12px 4px;margin:0}section,footer{scroll-margin-top:156px}} </style>
+footer{border-top:1px solid var(--line);padding:clamp(56px,8vw,88px) 0 52px;background:var(--paper);scroll-margin-top:96px}
+footer h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:12px}
+.forms{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px;align-items:start}
+.form-box{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:clamp(26px,3vw,36px);box-shadow:0 18px 40px rgba(60,52,38,.07);scroll-margin-top:110px}
+.form-box h3{font-size:24px;margin-bottom:8px}.form-box .sub{color:#4c473e;margin:0 0 22px;font-size:15px}
+.field{margin-bottom:16px}.field label{display:block;font-weight:700;font-size:14px;margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:var(--paper);font:inherit;font-size:16px;color:var(--ink)}
+.field textarea{min-height:96px;resize:vertical}
+.form-box .btn{width:100%;text-align:center;margin-top:6px}
+.done{display:none;margin-top:18px;padding:16px 18px;border:1px solid var(--sage);border-radius:12px;background:#eef1e7;color:var(--green);font-weight:700}
+.done.show{display:block}
+.small{color:var(--muted);font-size:14px;margin-top:44px;border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:1024px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){.hero-grid,.cards2,.points,.sample-grid,.forms{grid-template-columns:1fr}.nav{flex-wrap:wrap;height:auto;padding:14px 0 10px;gap:10px 18px}.menu{order:3;width:100%;margin-left:0;gap:6px;font-size:15px;padding-top:8px;border-top:1px solid var(--line);z-index:3}.menu a{flex:1;justify-content:center;min-height:48px;padding:12px 4px;margin:0}.logo{font-size:23px}.hero-btns .btn{flex:1;text-align:center}section,footer{scroll-margin-top:156px}.form-box{scroll-margin-top:170px}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}body{font-size:16px}.hero h1{font-size:33px}section h2{font-size:29px}.card-body{padding:20px}.sample{padding:28px 22px}.choice{padding:24px}}
+.forms{grid-template-columns:1fr;max-width:760px}.form-box{display:none}.form-box.open{display:block}body[data-view=seller] .hero,body[data-view=seller] #products,body[data-view=seller] #brand{display:none} body[data-view=brand] .hero,body[data-view=brand] #products,body[data-view=brand] #seller{display:none} body[data-view=main] .forms{display:none} </style>
 </head>
-<body>
+<body data-view="main">
 <header><div class="wrap nav">
 <a class="logo" href="#top">여백<small>YEOBAEK</small></a>
 <nav class="menu"><a href="#products">상품</a><a href="#seller">셀러 신청</a><a href="#brand">브랜드 입점</a></nav>
-<a class="btn" href="#apply">셀러 신청하기</a>
 </div></header>
 <main id="top">
 <div class="wrap hero"><div class="hero-grid">
@@ -72,7 +90,7 @@ footer h2{font-size:30px;margin-bottom:12px}.foot-grid{display:grid;grid-templat
 <p class="eyebrow">YEOBAEK PARTNER</p>
 <h1>인플루언서 아니어도 됩니다.<br>직접 사서 써보고, 후기 올리면 그게 판매예요.</h1>
 <p>여백은 좋은 물건을 만드는 브랜드와, 그 물건을 자기 계정으로 소개하는 셀러를 잇습니다. 재고도, 포장도, 배송도 셀러가 하지 않습니다.</p>
-<div class="hero-btns"><a class="btn" href="#seller">셀러 신청</a><a class="btn light" href="#brand">브랜드 입점</a></div>
+<div class="hero-btns"><a class="btn" href="#apply-seller">셀러 신청</a><a class="btn light" href="#apply-brand">브랜드 입점</a></div>
 </div>
 <img src="assets/hero3.jpg" alt="작업실에서 제품을 포장하고 촬영하는 모습">
 </div></div>
@@ -111,7 +129,7 @@ footer h2{font-size:30px;margin-bottom:12px}.foot-grid{display:grid;grid-templat
 <div class="point"><h3>팔 상품은 셀러가 고릅니다</h3><p>조건을 보고 내 채널과 맞는 상품만 골라 소개합니다. 팔고 싶지 않은 상품은 올리지 않아도 됩니다.</p></div>
 <div class="point"><h3>정산은 최소 주 1회</h3><p>판매가 일어나면 최소 주 1회 정산합니다. 주문과 정산 내역은 링크 단위로 투명하게 보여 드립니다.</p></div>
 </div>
-<a class="btn" href="#apply">셀러 신청하기</a>
+<a class="btn" href="#apply-seller">셀러 신청하기</a>
 </div></section>
 <section id="brand"><div class="wrap">
 <p class="eyebrow">03 — FOR BRANDS</p>
@@ -131,24 +149,42 @@ footer h2{font-size:30px;margin-bottom:12px}.foot-grid{display:grid;grid-templat
 <div class="choice"><span class="tag">선택 2</span><h4>첫 구매 비용 돌려주기</h4><p>셀러가 먼저 구매해 후기를 올리고, 일정 수량 이상 판매되면 첫 구매 비용을 정산할 때 돌려드립니다.</p></div>
 </div>
 </div>
-<a class="btn" href="#apply">브랜드 입점 신청하기</a>
+<a class="btn" href="#apply-brand">브랜드 입점 신청하기</a>
 </div></section>
 </main>
 <footer id="apply"><div class="wrap">
-<div class="foot-grid">
-<div>
 <p class="eyebrow">APPLY</p>
-<h2>신청 안내</h2>
-<p>셀러 신청은 소개하고 싶은 상품과 계정 주소만, 브랜드 입점은 제품 사진 두 장과 간단한 소개만 보내 주세요. 어떻게 소개할 수 있을지 먼저 정리해 회신드립니다.</p>
-<div class="hero-btns"><a class="btn" href="#seller">셀러 신청</a><a class="btn light" href="#brand">브랜드 입점</a></div>
+<h2>신청하기</h2>
+<p class="lead" style="margin-bottom:0">셀러 신청은 소개하고 싶은 상품과 계정 주소만, 브랜드 입점은 제품 소개만 남겨 주세요. 어떻게 소개할 수 있을지 먼저 정리해 회신드립니다.</p>
+<div class="forms">
+<form class="form-box open" id="apply-seller">
+<h3>셀러 신청</h3>
+<p class="sub">자기 계정으로 상품을 소개하고 싶은 분</p>
+<div class="field"><label for="s-name">이름</label><input id="s-name" name="name" required autocomplete="name" placeholder="홍길동"></div>
+<div class="field"><label for="s-contact">연락처 (이메일 또는 휴대전화)</label><input id="s-contact" name="contact" required placeholder="name@example.com"></div>
+<div class="field"><label for="s-account">계정 주소 (인스타그램·블로그·유튜브 등)</label><input id="s-account" name="account" required placeholder="https://"></div>
+<div class="field"><label for="s-product">소개하고 싶은 상품</label><input id="s-product" name="product" placeholder="예: 겨울 저녁 크림"></div>
+<div class="field"><label for="s-memo">한마디 (선택)</label><textarea id="s-memo" name="memo" placeholder="평소 어떤 콘텐츠를 올리는지 적어 주세요"></textarea></div>
+<button class="btn" type="submit">셀러 신청 제출</button>
+<p class="done" role="status">셀러 신청이 접수됐습니다. 확인 후 연락드리겠습니다.</p>
+</form>
+<form class="form-box" id="apply-brand">
+<h3>브랜드 입점 신청</h3>
+<p class="sub">제품을 셀러 후기로 알리고 싶은 브랜드</p>
+<div class="field"><label for="b-brand">브랜드명</label><input id="b-brand" name="brand" required placeholder="브랜드 이름"></div>
+<div class="field"><label for="b-name">담당자 이름</label><input id="b-name" name="name" required autocomplete="name" placeholder="홍길동"></div>
+<div class="field"><label for="b-contact">연락처 (이메일 또는 휴대전화)</label><input id="b-contact" name="contact" required placeholder="name@example.com"></div>
+<div class="field"><label for="b-sample">샘플 방식</label><select id="b-sample" name="sample"><option>기본 — 무료 샘플 없음</option><option>선택 1 — 무료 샘플 지원</option><option>선택 2 — 첫 구매 비용 돌려주기</option></select></div>
+<div class="field"><label for="b-product">제품 소개</label><textarea id="b-product" name="product" required placeholder="제품명, 가격, 특징을 적어 주세요"></textarea></div>
+<button class="btn" type="submit">브랜드 입점 신청 제출</button>
+<p class="done" role="status">브랜드 입점 신청이 접수됐습니다. 확인 후 연락드리겠습니다.</p>
+</form>
 </div>
-<div>
-<h3 class="serif" style="font-size:22px;margin-bottom:12px">연락처</h3>
-<p>고객센터 · 이메일: 오픈 시 표기<br>상호 · 대표 · 사업자등록번호 · 통신판매업 신고번호: 오픈 시 표기</p>
-<p class="note">문의 폼과 이메일은 오픈 시 연결됩니다.</p>
-</div>
-</div>
-<p class="small">여백 YEOBAEK · 브랜드 입점 · 셀러 제휴 파트너 허브 · 2026<br>화면의 브랜드와 제품은 제안용 예시입니다.</p>
+<p class="small">연락처: 고객센터 · 이메일 오픈 시 표기 · 상호 · 대표 · 사업자등록번호 · 통신판매업 신고번호 오픈 시 표기<br>여백 YEOBAEK · 브랜드 입점 · 셀러 제휴 파트너 허브 · 2026 · 화면의 브랜드와 제품은 제안용 예시입니다.</p>
 </div></footer>
-<script>document.querySelectorAll('.card img').forEach(function(i){i.addEventListener('error',function(){i.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="800" height="600" fill="#e9e3d3"/><text x="400" y="310" font-family="serif" font-size="34" fill="#7d8b74" text-anchor="middle">여백 YEOBAEK</text></svg>');});});</script> </body>
-</body></html>
+<script>
+document.querySelectorAll('.card img').forEach(function(i){i.addEventListener('error',function(){i.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="800" height="600" fill="#e9e3d3"/><text x="400" y="310" font-family="serif" font-size="34" fill="#7d8b74" text-anchor="middle">여백 YEOBAEK</text></svg>');});});
+document.querySelectorAll('form.form-box').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.done').classList.add('show');f.querySelector('button[type=submit]').textContent='신청 완료';});});
+function openForm(id){document.querySelectorAll('form.form-box').forEach(function(f){f.classList.toggle('open',f.id===id);});var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:'smooth',block:'start'});}} document.querySelectorAll('a[href="#apply-seller"],a[href="#apply-brand"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));openForm(a.getAttribute('href').slice(1));});}); if(location.hash==='#apply-brand'||location.hash==='#apply-seller'){openForm(location.hash.slice(1));} function setView(v,scrollTo){document.body.dataset.view=v;if(v==='seller'){openForm('apply-seller');}else if(v==='brand'){openForm('apply-brand');}if(scrollTo){var t=document.getElementById(scrollTo);if(t){t.scrollIntoView({behavior:'smooth',block:'start'});}}else{window.scrollTo({top:0,behavior:'smooth'});}} function route(hash){if(hash==='#seller'){setView('seller');}else if(hash==='#brand'){setView('brand');}else if(hash==='#apply-seller'){setView('seller','apply-seller');}else if(hash==='#apply-brand'){setView('brand','apply-brand');}else if(hash==='#products'){setView('main','products');}else{setView('main');}} document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var h=a.getAttribute('href');if(['#top','#products','#seller','#brand','#apply-seller','#apply-brand'].indexOf(h)>-1){e.preventDefault();history.replaceState(null,'',h);route(h);}});}); if(location.hash){route(location.hash);} </script>
+</body>
+</html>
